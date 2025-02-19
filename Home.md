@@ -10,7 +10,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4.1-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
 # 서비스 소개
-- 우리는 작은 로컬 카페 Grids & Circles 입니다. 고객들이 Coffe Bean package를 온라인 웹 사이트로 주문
+- 고객들이 Coffe Bean package를 온라인 웹 사이트로 주문
 - 매일 전날 오후 2시부터 오늘 오후 2시까지의 주문을 모아서 처리
 ---
 # 팀원 소개
