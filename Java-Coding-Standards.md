@@ -1,4 +1,4 @@
-# 📌 Java Code Standard
+# 📌 Java Coding Standards
 
 ## ✨ 1. 기본 원칙
 - **가독성 최우선**
