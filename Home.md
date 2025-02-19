@@ -5,8 +5,8 @@
 ![MySQL](https://img.shields.io/badge/MySQL-8.0.37-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ---
 ## **Frontend**
-![Next.js](https://img.shields.io/badge/Next.js-15.1.7-000000?style=flat-square&logo=next.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-15.1.7-000000?style=flat-square&logo=next.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4.1-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white)
 
 # 서비스 소개
