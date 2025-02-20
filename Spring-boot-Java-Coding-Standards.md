@@ -68,7 +68,7 @@ String error;
 | 기능       | Controller 메서드명                      | Service 메서드명               | Repository 메서드명          |
 |------------|---------------------------------|---------------------------|---------------------------|
 | **Create** (POST) | `createUser(UserForm userForm)`     | `createUser(UserForm userForm)` | `save(User user)` *(JPA 기본)* |
-| **Read (단일 조회)** (GET) | `getUserById(Long id)`       | `getUserById(Long id)`     | `findUserById(Long id)`  |
+| **Read (단일 조회)** (GET) | `getUserById(Long id)`       | `getUserById(Long id)`     | `findById(Long id)` *(JPA 기본)*  |
 | **Read (목록 조회)** (GET) | `getUserList()`             | `getUserList()`           | `findAll()` *(JPA 기본)* |
 | **Update** (PUT) | `updateUser(Long id, UserForm userForm)` | `updateUser(Long id, UserForm userForm)` | `save(User user)` *(JPA 기본, ID 존재 시 업데이트)* |
 | **Delete** (DELETE) | `deleteUserById(Long id)`       | `deleteUserById(Long id)` | `deleteById(Long id)` *(JPA 기본)* |
