@@ -14,7 +14,7 @@
 - 매일 전날 오후 2시부터 오늘 오후 2시까지의 주문을 모아서 처리
 ---
 # 팀원 소개
-|  |  |  |  |  |
-|----------|----------|----------|----------|----------|
-| 이준호    | 서세훈   | 강을찬   | 옥정현   | 전기범   |
-| junho767    | sehun-Seo3   | TheGreatKang   | okjunghyeon   | JunKiBeom   |
+| 이준호 | 서세훈 | 강을찬 | 옥정현 | 전기범 |
+|--------|--------|--------|--------|--------|
+| <img src="https://avatars.githubusercontent.com/u/24312178?v=4" alt="이준호" width="150"> | <img src="https://avatars.githubusercontent.com/u/113406474?v=4" alt="서세훈" width="150"> | <img src="https://avatars.githubusercontent.com/u/77500386?v=4" alt="강을찬" width="150"> | <img src="https://avatars.githubusercontent.com/u/121337409?v=4" alt="옥정현" width="150"> | <img src="https://avatars.githubusercontent.com/u/37178265?v=4" alt="전기범" width="150"> |
+| [junho767](https://github.com/junho767) | [sehun-Seo3](https://github.com/sehun-Seo3) | [TheGreatKang](https://github.com/TheGreatKang) | [okjunghyeon](https://github.com/okjunghyeon) | [JunKiBeom](https://github.com/JunKiBeom) |
