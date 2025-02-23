@@ -42,7 +42,7 @@ const MAX_RETRY_COUNT = 3;
 ---
 
 ## 🎨 3. 코드 스타일
-- function 대신 화살표 함수 사용
+### function 대신 화살표 함수 사용
 
 ```typescript
 // ❌ 잘못된 예시
@@ -55,4 +55,9 @@ const fun = (a: number, b: number): number => {
   return a + b;
 };
 ```
-
+### 🔹 interface, type 기준
+- 객체 구조 정의 -> interface
+- 확장 가능한 구조 (상속 필요한 경우) -> interface
+- 유니온(|) 타입이 필요할 경우 -> type
+- 여러 타입을 조합해야 경우 (&) -> type
+- 함수 타입을 정의할 경우 -> type
