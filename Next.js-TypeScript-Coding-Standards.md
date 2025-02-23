@@ -42,7 +42,7 @@ const MAX_RETRY_COUNT = 3;
 ---
 
 ## 🎨 3. 코드 스타일
-### function 대신 화살표 함수 사용
+### 🔹 function 대신 화살표 함수 사용
 
 ```typescript
 // ❌ 잘못된 예시
